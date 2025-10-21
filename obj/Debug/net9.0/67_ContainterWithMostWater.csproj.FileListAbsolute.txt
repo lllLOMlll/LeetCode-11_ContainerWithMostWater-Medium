@@ -1,0 +1,15 @@
+C:\Users\louis\Documents\Code\LeetCode\Medium\11_ContainerWithMostWater\67_ContainterWithMostWater\obj\Debug\net9.0\67_ContainterWithMostWater.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\louis\Documents\Code\LeetCode\Medium\11_ContainerWithMostWater\67_ContainterWithMostWater\obj\Debug\net9.0\67_ContainterWithMostWater.AssemblyInfoInputs.cache
+C:\Users\louis\Documents\Code\LeetCode\Medium\11_ContainerWithMostWater\67_ContainterWithMostWater\obj\Debug\net9.0\67_ContainterWithMostWater.AssemblyInfo.cs
+C:\Users\louis\Documents\Code\LeetCode\Medium\11_ContainerWithMostWater\67_ContainterWithMostWater\obj\Debug\net9.0\67_ContainterWithMostWater.csproj.CoreCompileInputs.cache
+C:\Users\louis\Documents\Code\LeetCode\Medium\11_ContainerWithMostWater\67_ContainterWithMostWater\obj\Debug\net9.0\67_ContainterWithMostWater.sourcelink.json
+C:\Users\louis\Documents\Code\LeetCode\Medium\11_ContainerWithMostWater\67_ContainterWithMostWater\bin\Debug\net9.0\67_ContainterWithMostWater.exe
+C:\Users\louis\Documents\Code\LeetCode\Medium\11_ContainerWithMostWater\67_ContainterWithMostWater\bin\Debug\net9.0\67_ContainterWithMostWater.deps.json
+C:\Users\louis\Documents\Code\LeetCode\Medium\11_ContainerWithMostWater\67_ContainterWithMostWater\bin\Debug\net9.0\67_ContainterWithMostWater.runtimeconfig.json
+C:\Users\louis\Documents\Code\LeetCode\Medium\11_ContainerWithMostWater\67_ContainterWithMostWater\bin\Debug\net9.0\67_ContainterWithMostWater.dll
+C:\Users\louis\Documents\Code\LeetCode\Medium\11_ContainerWithMostWater\67_ContainterWithMostWater\bin\Debug\net9.0\67_ContainterWithMostWater.pdb
+C:\Users\louis\Documents\Code\LeetCode\Medium\11_ContainerWithMostWater\67_ContainterWithMostWater\obj\Debug\net9.0\67_ContainterWithMostWater.dll
+C:\Users\louis\Documents\Code\LeetCode\Medium\11_ContainerWithMostWater\67_ContainterWithMostWater\obj\Debug\net9.0\refint\67_ContainterWithMostWater.dll
+C:\Users\louis\Documents\Code\LeetCode\Medium\11_ContainerWithMostWater\67_ContainterWithMostWater\obj\Debug\net9.0\67_ContainterWithMostWater.pdb
+C:\Users\louis\Documents\Code\LeetCode\Medium\11_ContainerWithMostWater\67_ContainterWithMostWater\obj\Debug\net9.0\67_ContainterWithMostWater.genruntimeconfig.cache
+C:\Users\louis\Documents\Code\LeetCode\Medium\11_ContainerWithMostWater\67_ContainterWithMostWater\obj\Debug\net9.0\ref\67_ContainterWithMostWater.dll
